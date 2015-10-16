@@ -2,6 +2,8 @@ This is how you distribute this Python package on PyPI.
 
 More info: http://peterdowns.com/posts/first-time-with-pypi.html
 
+Also: https://hynek.me/articles/sharing-your-labor-of-love-pypi-quick-and-dirty/
+
 `.pypirc`
 
 ```
