@@ -24,7 +24,9 @@ password: {{your_password}}
 ## Testing
 
     python setup.py register -r testpypi
-    python setup.py sdist upload -r testpypi
+
+    python setup.py sdist
+    twine upload -r testpypi dist/restgate-0.0.4.tar.gz
 
 ## Live
 
